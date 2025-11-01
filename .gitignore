@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Editor files
+.idea/
+.vscode/
+
+# Game saves or temp files
+saves/
